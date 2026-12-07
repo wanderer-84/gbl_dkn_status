@@ -1,0 +1,197 @@
+{
+ "format": 1,
+ "generated_at": "2026-12-07",
+ "game_db_version": 1794824366,
+ "intro": "Squadre aggiornate al 07/12/2026 attorno ai leader da 220% usciti negli ultimi 90 giorni (dal 13/09 al 12/11/2026: nelle ultime settimane non sono arrivati leader nuovi di questo livello). I membri sono scelti tra tutte le carte del gioco, non solo dal tuo box, con lo stesso motore delle squadre generali dell'app. Le carte che non possiedi sono segnate: per sostituirle prova le alternative della scheda Generali.",
+ "teams": [
+  {
+   "id": "saviors-super-saiyan-trunks-teen-1034591",
+   "title": "Saviors: Super Saiyan Trunks (Teen)",
+   "kind": "generale",
+   "slots": [
+    1034591,
+    1033591,
+    1034121,
+    1034031,
+    1032551,
+    1032581,
+    1034591
+   ],
+   "new_cards": [
+    1034591
+   ],
+   "strategy": "Super Saiyan Trunks (Teen) dà Ki +3 e ATK +200% a \"Saviors\" o \"Time Travelers\"; il +20% in più scatta solo con tutti e cinque i tipi in squadra, ma questa formazione (AGL, STR e TEQ) non ha unità PHY e INT, quindi ogni unità riceve +200%. Rotazione 1-2: Super Saiyan Trunks (Teen) con Super Saiyan God Vegeta (Ultra Supervillain) (5 link in comune); rotazione 4-5: Super Saiyan Goku con Super Saiyan 4 Goku (DAIMA) (5 link). Floater: Perfect Cell e Super Saiyan 3 Vegeta (DAIMA), entrambi con parata e riduzione danni del 30%. Super Saiyan Goku è il più resistente (riduzione danni 50%, parata e schivata); Super Saiyan 4 Goku (DAIMA) aumenta l'ATK degli alleati e Super Saiyan 3 Vegeta (DAIMA) la loro DEF. Amico consigliato: un altro Super Saiyan Trunks (Teen) (stessa leader skill).",
+   "links_a": [
+    "Fierce Battle",
+    "Legendary Power",
+    "Prepared for Battle",
+    "Royal Lineage",
+    "Super Saiyan"
+   ],
+   "links_b": [
+    "Fierce Battle",
+    "Kamehameha",
+    "Legendary Power",
+    "Prepared for Battle",
+    "Super Saiyan"
+   ]
+  },
+  {
+   "id": "earth-bred-fighters-great-saiyaman-2-1034731",
+   "title": "Earth-Bred Fighters: Great Saiyaman 2",
+   "kind": "generale",
+   "slots": [
+    1034731,
+    1013391,
+    1027581,
+    1034341,
+    1025561,
+    1034461,
+    1034731
+   ],
+   "new_cards": [
+    1034731
+   ],
+   "strategy": "Great Saiyaman 2 dà Ki +3 e ATK +170% a \"Earth-Bred Fighters\" o \"Special Pose\", più un ulteriore +50% a chi è anche \"Earthlings\", \"Movie Heroes\" o \"Peppy Gals\": tutte le unità di questa squadra ricevono +220%. Rotazione 1-2: Great Saiyaman 2 (riduzione danni 65%, Ki agli alleati) con Great Saiyaman 1 & 2 (4 link in comune), che aumenta l'ATK degli alleati, schiva e può sopravvivere a un colpo letale. Rotazione 4-5: Gohan (Beast) con Ultimate Gohan (6 link), entrambi con parata; Gohan (Beast) ha anche riduzione danni del 58% e contrattacco. Floater: Pilaf & Shu & Mai (aumenta ATK e DEF degli alleati e sopravvive a un colpo letale) e Super Saiyan God Goku (riduzione danni 50%, parata e schivata). Amico consigliato: un altro Great Saiyaman 2 (stessa leader skill); dalle priorità alle medaglie la Super EZA di Great Saiyaman 1 & 2 e le EZA di Pilaf & Shu & Mai, Ultimate Gohan e Super Saiyan God Goku.",
+   "links_a": [
+    "Hero of Justice",
+    "Infighter",
+    "Patrol",
+    "Signature Pose"
+   ],
+   "links_b": [
+    "All in the Family",
+    "Fierce Battle",
+    "Infighter",
+    "Legendary Power",
+    "Saiyan Warrior Race",
+    "Shocking Speed"
+   ]
+  },
+  {
+   "id": "majin-buu-saga-buu-kid-1034151",
+   "title": "Majin Buu Saga: Buu (Kid)",
+   "kind": "generale",
+   "slots": [
+    1034151,
+    1026431,
+    1033061,
+    1034121,
+    1033971,
+    1033011,
+    1034151
+   ],
+   "new_cards": [
+    1034151
+   ],
+   "strategy": "Buu (Kid) dà Ki +3 e ATK +170% a \"Majin Buu Saga\", \"Majin Power\" o \"Sworn Enemies\", più un ulteriore +50% a chi è anche \"Demonic Power\", \"Planetary Destruction\" o \"Resurrected Warriors\": tutte le unità di questa squadra ricevono +220%. Rotazione 1-2: Buu (Kid) con Buu (Super) (5 link in comune); Buu (Kid) ha riduzione danni del 50%, schivata e può sopravvivere a un colpo letale. Rotazione 4-5: Perfect Cell con Frieza (Final Form) (3 link); Frieza (Final Form) è il più resistente (riduzione danni 65% e parata). Floater: Majin Vegeta + Super Saiyan 2 Goku (Angel) e Dabura, che schiva e contrattacca. Amico consigliato: un altro Buu (Kid) (stessa leader skill); Buu (Super) ha un'EZA disponibile.",
+   "links_a": [
+    "Brutal Beatdown",
+    "Fierce Battle",
+    "Infinite Regeneration",
+    "Legendary Power",
+    "Majin"
+   ],
+   "links_b": [
+    "Big Bad Bosses",
+    "Fierce Battle",
+    "Legendary Power"
+   ]
+  },
+  {
+   "id": "final-trump-card-super-saiyan-3-goku-1034201",
+   "title": "Final Trump Card: Super Saiyan 3 Goku",
+   "kind": "generale",
+   "slots": [
+    1034201,
+    1033061,
+    1034151,
+    1034741,
+    1034761,
+    1026161,
+    1034201
+   ],
+   "new_cards": [
+    1034201
+   ],
+   "strategy": "Super Saiyan 3 Goku dà Ki +3 e ATK +220% a \"Final Trump Card\" o \"Majin Buu Saga\": tutte le unità di questa squadra ricevono +220%. Rotazione 1-2: Super Saiyan 3 Goku con Majin Vegeta + Super Saiyan 2 Goku (Angel) (4 link in comune). Rotazione 4-5: Super Saiyan Goku (Angel) & Super Saiyan Vegeta (Angel) con Super Saiyan Goku & Super Saiyan Vegeta (6 link), entrambi con riduzione danni del 30% e schivata. Floater: Buu (Kid), il più resistente (riduzione danni 50%, schivata, sopravvive a un colpo letale), e Goku (parata, schivata, contrattacco e anche lui sopravvive a un colpo letale). Amico consigliato: un altro Super Saiyan 3 Goku (stessa leader skill); dalle priorità alle medaglie le Super EZA delle due LR della rotazione 4-5 e l'EZA di Goku.",
+   "links_a": [
+    "Fierce Battle",
+    "Legendary Power",
+    "Saiyan Warrior Race",
+    "Super Saiyan"
+   ],
+   "links_b": [
+    "Experienced Fighters",
+    "Fierce Battle",
+    "Kamehameha",
+    "Legendary Power",
+    "Prepared for Battle",
+    "Super Saiyan"
+   ]
+  },
+  {
+   "id": "androids-cell-saga-perfect-cell-1034121",
+   "title": "Androids/Cell Saga: Perfect Cell",
+   "kind": "generale",
+   "slots": [
+    1034121,
+    1022701,
+    1033971,
+    1034071,
+    1034591,
+    1034151,
+    1034121
+   ],
+   "new_cards": [
+    1034121
+   ],
+   "strategy": "Perfect Cell dà Ki +3 e ATK +220% a \"Androids/Cell Saga\" o \"Sworn Enemies\": tutte le unità di questa squadra ricevono +220%. Rotazione 1-2: Perfect Cell con Cell (2nd Form) (4 link in comune), entrambi con parata; Cell (2nd Form) ha un'EZA disponibile. Rotazione 4-5: Super Saiyan Gohan (Youth) con Super Saiyan Trunks (Teen) (4 link). Floater: Frieza (Final Form), il più resistente (riduzione danni 65% e parata), e Buu (Kid) (riduzione danni 50%, schivata, sopravvive a un colpo letale). Amico consigliato: un altro Perfect Cell (stessa leader skill).",
+   "links_a": [
+    "Big Bad Bosses",
+    "Fierce Battle",
+    "Messenger from the Future",
+    "Nightmare"
+   ],
+   "links_b": [
+    "Fierce Battle",
+    "Legendary Power",
+    "Prepared for Battle",
+    "Super Saiyan"
+   ]
+  },
+  {
+   "id": "androids-cell-saga-super-saiyan-gohan-youth-1034071",
+   "title": "Androids/Cell Saga: Super Saiyan Gohan (Youth)",
+   "kind": "generale",
+   "slots": [
+    1034071,
+    1032921,
+    1034121,
+    1034031,
+    1034201,
+    1033061,
+    1034071
+   ],
+   "new_cards": [
+    1034071
+   ],
+   "strategy": "Super Saiyan Gohan (Youth) dà Ki +3 e ATK +170% a \"Androids/Cell Saga\", \"Golden Fighters\" o \"Kamehameha\", più un ulteriore +50% a chi è anche \"Entrusted Will\", \"Mastered Evolution\" o \"Tournament Participants\": tutte le unità di questa squadra ricevono +220%. Rotazione 1-2: Super Saiyan Gohan (Youth) con Goku (Ultra Instinct -Sign-) + Super Saiyan God SS Evolved Vegeta (4 link in comune), il più resistente della squadra (riduzione danni 60%, schivata, sopravvive a un colpo letale). Rotazione 4-5: Super Saiyan Goku con Super Saiyan 3 Goku (7 link); Super Saiyan Goku ha riduzione danni del 50%, parata e schivata. Floater: Perfect Cell e Majin Vegeta + Super Saiyan 2 Goku (Angel), entrambi con parata. Amico consigliato: un altro Super Saiyan Gohan (Youth); in alternativa Super Saiyan 4 Goku (DAIMA), che dà anche lui +220% a tutta la squadra.",
+   "links_a": [
+    "Fierce Battle",
+    "Kamehameha",
+    "Legendary Power",
+    "Prepared for Battle"
+   ],
+   "links_b": [
+    "Fierce Battle",
+    "Golden Warrior",
+    "Kamehameha",
+    "Legendary Power",
+    "Prepared for Battle",
+    "Saiyan Warrior Race",
+    "Super Saiyan"
+   ]
+  }
+ ]
+}
