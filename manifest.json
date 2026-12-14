@@ -1,0 +1,36 @@
+{
+ "schema_version": 1,
+ "game_db_version": 1796623353,
+ "game_apk_version": "6.7.0",
+ "source_commit": "3cb52a39f7cce16e544f4a60bb056b8ca3228d1e",
+ "source_updated_at": "2026-12-07T21:38:12Z",
+ "built_at": "2026-12-14 14:35:03Z",
+ "pack": {
+  "file": "pack.db.gz",
+  "size": 3546880,
+  "sha256": "10bbce7b9b0632d757220d728fa814db8d3b39f4a67e46032b116c13057937b9"
+ },
+ "icons": {
+  "file": "icons.zip",
+  "size": 34393733,
+  "sha256": "40594bca60f7d200f199c5778448516f6c1345c3ef6742cb628f3df09be26079",
+  "count": 2593
+ },
+ "counts": {
+  "cards": 4048,
+  "card_specials": 6555,
+  "passive_effects": 25837,
+  "links": 133,
+  "items": 79,
+  "memories": 207,
+  "stages": 3243,
+  "stage_battles": 14362,
+  "enemies": 5474,
+  "missions": 23635,
+  "stage_enemy_stats": 5075,
+  "stage_restrictions": 2564,
+  "stage_banned": 12056,
+  "stage_allowed": 1576,
+  "stage_required": 242
+ }
+}
